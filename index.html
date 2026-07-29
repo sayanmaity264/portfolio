@@ -95,10 +95,10 @@
 		<!-- ================= INTRO / HERO ================= -->
 		<section id="intro" class="section intro-section">
 			<div class="section-inner">
-				<p class="eyebrow reveal">Based in Kolkata, West Bengal, India</p>
+				<p class="eyebrow reveal">Based in South 24 Parganas, West Bengal, India</p>
 				<h2 class="intro-heading reveal">I turn raw data into dashboards people actually use.</h2>
 				<p class="intro-lede reveal">
-					Computer Science Engineering graduate (B.Tech, 2026). I clean messy spreadsheets,
+					Final-year Computer Science Engineering student, graduating in 2026. I clean messy spreadsheets,
 					build dashboards in Power BI and Tableau, and write Python and SQL to automate the parts of the job
 					nobody wants to do twice.
 				</p>
@@ -119,18 +119,16 @@
 				<h2 class="section-title reveal">About</h2>
 				<div class="about-content reveal">
 					<p>
-						I completed my B.Tech in Computer Science Engineering at Guru Nanak Institute of Technology
-						in 2026 with a CGPA of 8.8/10. Most of what I build sits at the intersection of
+						I'm a final-year Computer Science Engineering student at Guru Nanak Institute of Technology,
+						graduating in 2026 with a CGPA of 8.8/10. Most of what I build sits at the intersection of
 						data and code: an Excel dashboard for bike sales figures, a Power BI model built from a
-						data-professionals survey, a Tableau dashboard on Airbnb pricing, and a Python script that
+						data-professionals survey, a Tableau dashboard on Airbnb pricing, a churn analysis on customer data pulled from SQLite, and a Python script that
 						sorts files so I don't have to.
 					</p>
 					<p>
 						Outside the data stack, I like poking at the rest of the toolbox too. I've containerized a
 						Flask app with Docker — a plain build and a distroless multi-stage one — and worked through
-						deploying it to AWS ECS as part of a DevOps course. I also built a small real-time multiplayer
-						Ludo game with Node.js and Socket.IO, mostly to understand how WebSockets actually keep game
-						state in sync instead of just reading about it.
+						deploying it to AWS ECS as part of a DevOps course.
 					</p>
 					<p>
 						Right now I'm looking for an entry-level data analyst role — somewhere I can keep doing this
@@ -210,7 +208,7 @@
 		<section id="projects" class="section">
 			<div class="section-inner">
 				<h2 class="section-title reveal">Projects</h2>
-				<p class="section-lede reveal">Seven projects that cover most of what I actually do — data cleaning, dashboards, automation, and a couple of software builds outside the data stack.</p>
+				<p class="section-lede reveal">Six projects that cover most of what I actually do — data cleaning, dashboards, churn analysis and automation, plus a containerized Flask deployment outside the data stack.</p>
 
 				<div class="project-grid">
 
@@ -257,6 +255,20 @@
 					</article>
 
 					<article class="project-card reveal">
+						<div class="project-thumb" data-icon="chart">
+							<svg class="icon" aria-hidden="true"><use href="#icon-chart"></use></svg>
+						</div>
+						<div class="project-body">
+							<h3>Customer Churn Analysis</h3>
+							<p class="project-tech">Python · Pandas · SQLite · Matplotlib / Seaborn</p>
+							<p>Pulled customer, subscription and support-ticket tables from a SQLite database with pandas, then cleaned the data and engineered features — churn flag, tenure, risk tiers — to measure what actually drives customers to leave. Found a strong link between support escalations and churn (r = 0.77) and broke the 28.6% churn rate down by plan, signup source and state to show where revenue is most at risk.</p>
+							<a class="project-link" href="https://github.com/sayanmaity264/Data-Analytics-Portfolio/blob/main/Python/churn.ipynb" target="_blank" rel="noopener noreferrer">
+								View on GitHub <svg class="icon icon-sm" aria-hidden="true"><use href="#icon-external"></use></svg>
+							</a>
+						</div>
+					</article>
+
+					<article class="project-card reveal">
 						<div class="project-thumb" data-icon="code">
 							<svg class="icon" aria-hidden="true"><use href="#icon-code"></use></svg>
 						</div>
@@ -279,34 +291,6 @@
 							<p class="project-tech">Python · Flask · Docker · AWS ECS</p>
 							<p>A small Flask app containerized two ways — a plain single-stage build and a distroless multi-stage build for production — with a /health endpoint for load balancer checks. Built while working through a course on containerization and ECS deployment.</p>
 							<a class="project-link" href="https://github.com/sayanmaity264/test-api--ec2-docker" target="_blank" rel="noopener noreferrer">
-								View on GitHub <svg class="icon icon-sm" aria-hidden="true"><use href="#icon-external"></use></svg>
-							</a>
-						</div>
-					</article>
-
-					<article class="project-card reveal">
-						<div class="project-thumb" data-icon="code">
-							<svg class="icon" aria-hidden="true"><use href="#icon-code"></use></svg>
-						</div>
-						<div class="project-body">
-							<h3>Real-Time Ludo Game</h3>
-							<p class="project-tech">Node.js · Express · Socket.IO</p>
-							<p>A real-time multiplayer Ludo demo — players connect and take turns rolling dice with board state kept in sync across clients over WebSockets. Built to actually understand real-time state management, not just read about it.</p>
-							<a class="project-link" href="https://github.com/sayanmaity264/ludo-user" target="_blank" rel="noopener noreferrer">
-								View on GitHub <svg class="icon icon-sm" aria-hidden="true"><use href="#icon-external"></use></svg>
-							</a>
-						</div>
-					</article>
-
-					<article class="project-card reveal">
-						<div class="project-thumb" data-icon="code">
-							<svg class="icon" aria-hidden="true"><use href="#icon-code"></use></svg>
-						</div>
-						<div class="project-body">
-							<h3>Amazon Price Tracker</h3>
-							<p class="project-tech">Python · BeautifulSoup · Requests · Pandas</p>
-							<p>Scrapes the title, price and rating off an Amazon product page and logs each check to a CSV with pandas. Wrapped it in a loop that re-checks the price roughly once a day, so the CSV builds into a simple price history over time.</p>
-							<a class="project-link" href="https://github.com/sayanmaity264/Data-Analytics-Portfolio/blob/main/Python/Amazon_Web_Scraping.ipynb" target="_blank" rel="noopener noreferrer">
 								View on GitHub <svg class="icon icon-sm" aria-hidden="true"><use href="#icon-external"></use></svg>
 							</a>
 						</div>
